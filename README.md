@@ -1,6 +1,7 @@
 # PULSO HISTÓRICO — Revista Digital de Análisis Político e Historia Social
 
 **Edición Especial N.º 01 · Diciembre de 2026**  
+**Autoras:** Leslie Fabiana Ortez Ramírez · Anayely Carmen Meléndez Franco  
 **Asignatura:** Cambio Social (Ciclo 02-2026) · El Salvador
 
 ## Temas desarrollados

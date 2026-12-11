@@ -1075,12 +1075,8 @@
   <section class="edit-drawer" id="edit-drawer">
     <div class="edit-grid">
       <div class="edit-field">
-        <label for="inp-students">Estudiante(s) / Carnet</label>
-        <input id="inp-students" type="text" value="[Nombre Estudiante 1 — Carnet] · [Nombre Estudiante 2 — Carnet]" oninput="syncMeta()">
-      </div>
-      <div class="edit-field">
-        <label for="inp-teacher">Docente</label>
-        <input id="inp-teacher" type="text" value="[Nombre del Docente]" oninput="syncMeta()">
+        <label for="inp-students">Autoras</label>
+        <input id="inp-students" type="text" value="Leslie Fabiana Ortez Ramírez · Anayely Carmen Meléndez Franco" oninput="syncMeta()">
       </div>
       <div class="edit-field">
         <label for="inp-inst">Cátedra / Ciclo</label>
@@ -1137,8 +1133,8 @@
 
           <div class="cover-colophon-strip">
             <div>
-              <strong>Redacción y análisis:</strong> <span id="meta-students">[Nombre Estudiante 1 — Carnet] · [Nombre Estudiante 2 — Carnet]</span><br>
-              <span id="meta-inst">Cambio Social · Tercer Parcial · Ciclo 02-2026</span> · Docente: <span id="meta-teacher">[Nombre del Docente]</span>
+              <strong>Redacción y análisis:</strong> <span id="meta-students">Leslie Fabiana Ortez Ramírez · Anayely Carmen Meléndez Franco</span><br>
+              <span id="meta-inst">Cambio Social · Tercer Parcial · Ciclo 02-2026</span>
             </div>
             <div style="text-align:right; white-space:nowrap; font-size:8.4px; letter-spacing:0.14em; text-transform:uppercase;">
               Ensayo fotográfico · Pág. 08<br>
@@ -1918,7 +1914,6 @@
 
     function syncMeta() {
       document.getElementById('meta-students').textContent = document.getElementById('inp-students').value;
-      document.getElementById('meta-teacher').textContent = document.getElementById('inp-teacher').value;
       document.getElementById('meta-inst').textContent = document.getElementById('inp-inst').value;
     }
 
